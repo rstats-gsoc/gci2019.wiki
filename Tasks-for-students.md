@@ -9,3 +9,36 @@ Mentor responsibilities are listed on
 https://developers.google.com/open-source/gci/help/responsibilities#mentor_responsibilities
 
 TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
+
+Tasks list
+
+- Find issues which are labeled as beginner-task, and fix/close them.
+  - 6 in [data.table](https://github.com/Rdatatable/data.table/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner-task) as of 16 Oct 2019.
+  - other packages?
+- Find packages without pkgdown web sites, and make them.
+  - https://github.com/tdhock/penaltyLearning
+  - https://github.com/tdhock/PeakSegOptimal
+  - https://github.com/tdhock/PeakSegDP
+  - https://github.com/tdhock/PeakSegJoint
+  - https://github.com/tdhock/PeakSegPipeline
+  - https://github.com/tdhock/PeakSegDisk
+  - https://github.com/tdhock/animint2
+  - https://github.com/tdhock/namedCapture
+  - https://github.com/tdhock/directlabels
+  - https://github.com/tdhock/nc
+  - https://github.com/tdhock/WeightedROC
+- Fix CRAN packages with WARN, e.g.
+  - https://cloud.r-project.org/web/checks/check_results_re2r.html, e.g. solaris warnings should be easy to fix by moving unicode text to inst/extdata/file_with_unicode.txt
+  - https://cloud.r-project.org/web/checks/check_results_Segmentor3IsBack.html
+- Add URL/BugReports to DESCRIPTION file of R packages that are on github, e.g.
+  - https://github.com/tdhock/penaltyLearning
+  - https://github.com/tdhock/PeakSegOptimal
+  - https://github.com/tdhock/PeakSegDP
+  - https://github.com/tdhock/PeakSegJoint
+  - https://github.com/tdhock/PeakSegPipeline
+  - https://github.com/tdhock/PeakSegDisk
+  - https://github.com/tdhock/animint2
+  - https://github.com/tdhock/namedCapture
+  - https://github.com/tdhock/directlabels
+  - https://github.com/tdhock/nc
+  - https://github.com/tdhock/WeightedROC
