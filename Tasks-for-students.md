@@ -36,3 +36,6 @@ Tasks list
   - https://github.com/tdhock/PeakSegJoint
   - https://github.com/tdhock/directlabels
   - https://github.com/tdhock/WeightedROC
+
+Mentors:
+- Toby Dylan Hocking, toby.hocking@r-project.org, https://github.com/tdhock
