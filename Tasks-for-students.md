@@ -45,3 +45,4 @@ Mentors:
 - Toby Dylan Hocking, toby.hocking@r-project.org, https://github.com/tdhock
 - Benaiah C. Ubah, ubah.ben22@gmail.com, https://github.com/benubah
 - Avinash Barnwal, avinashbarnwal123@gmail.com, https://github.com/avinashbarnwal
+- John C. Nash, nashjc@uottawa.ca, https://github.com/nashjc
