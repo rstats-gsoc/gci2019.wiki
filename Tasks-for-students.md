@@ -37,6 +37,10 @@ Tasks list
   - https://github.com/tdhock/directlabels
   - https://github.com/tdhock/WeightedROC
 
+- Restructure package and documentation
+  - https://github.com/avinashbarnwal/Momentum-Strategy
+
+
 Mentors:
 - Toby Dylan Hocking, toby.hocking@r-project.org, https://github.com/tdhock
 - Benaiah C. Ubah, ubah.ben22@gmail.com, https://github.com/benubah
