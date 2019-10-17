@@ -36,8 +36,20 @@ Tasks list
   - https://github.com/tdhock/PeakSegJoint
   - https://github.com/tdhock/directlabels
   - https://github.com/tdhock/WeightedROC
+- Setup linux/mac/windows CI + code coverage + badges in README. Good examples are [https://github.com/HenrikBengtsson/future/#software-status](future) [https://github.com/tidyverse/tidyr#tidyr-](tidyr)
+  - https://github.com/tdhock/penaltyLearning only has travis/linux CI
+  - https://github.com/tdhock/PeakSegOptimal only has travis/linux CI
+  - https://github.com/tdhock/PeakSegDP only has travis/linux CI
+  - https://github.com/tdhock/PeakSegJoint only has travis/linux CI
+  - https://github.com/tdhock/PeakSegPipeline only has travis/linux and appveyor/windows CI
+  - https://github.com/tdhock/PeakSegDisk only has travis/linux and appveyor/windows CI
+  - https://github.com/tdhock/animint2 only has travis/linux CI
+  - https://github.com/tdhock/namedCapture only has travis/linux CI and code coverage
+  - https://github.com/tdhock/directlabels only has travis/linux CI
+  - https://github.com/tdhock/nc only has travis/linux CI and code coverage
+  - https://github.com/tdhock/WeightedROC only has travis/linux CI and code coverage
 
-- Restructure package and documentation
+- Restructure package and documentation (NEED TO BE MORE SPECIFIC)
   - https://github.com/avinashbarnwal/Momentum-Strategy
 
 - Run example code provided within package documentation and report errors through issue reporting
