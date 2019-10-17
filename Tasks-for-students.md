@@ -40,9 +40,13 @@ Tasks list
 - Restructure package and documentation
   - https://github.com/avinashbarnwal/Momentum-Strategy
 
+- Run example code provided within package documentation and report errors through issue reporting
+  - https://github.com/vijaybarve/bdvis
+  - https://github.com/vijaybarve/taxotools
 
 Mentors:
 - Toby Dylan Hocking, toby.hocking@r-project.org, https://github.com/tdhock
 - Benaiah C. Ubah, ubah.ben22@gmail.com, https://github.com/benubah
 - Avinash Barnwal, avinashbarnwal123@gmail.com, https://github.com/avinashbarnwal
 - John C. Nash, nashjc@uottawa.ca, https://github.com/nashjc
+- Vijay Barve, vijay.barve@gmail.com, https://github.com/vijaybarve
