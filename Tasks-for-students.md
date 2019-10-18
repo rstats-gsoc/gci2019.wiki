@@ -62,3 +62,4 @@ Mentors:
 - Avinash Barnwal, avinashbarnwal123@gmail.com, https://github.com/avinashbarnwal
 - John C. Nash, nashjc@uottawa.ca, https://github.com/nashjc
 - Vijay Barve, vijay.barve@gmail.com, https://github.com/vijaybarve
+- Sunny Dhoke, sunnydhoke22@gmail.com, https://github.com/sunn-e
