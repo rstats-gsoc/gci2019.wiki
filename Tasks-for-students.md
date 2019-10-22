@@ -1,3 +1,5 @@
+## Overview of appropriate tasks
+
 The project ideas need to be small tasks (each doable in a few hours) suitable for high school students. Some appropriate ideas (with links to more detailed descriptions on the Common Task Info page):
 - closing issues
 - fixing simple bugs
@@ -13,9 +15,9 @@ Some ideas which are NOT appropriate include:
 Mentor responsibilities are listed on
 https://developers.google.com/open-source/gci/help/responsibilities#mentor_responsibilities
 
-TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
+## Tasks list
 
-Tasks list
+TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
 
 - Find issues which are labeled as beginner-task, and fix/close them.
   - create separate sample packages with following functions each: calculator, basic x-y graphs , (things can be added more)
