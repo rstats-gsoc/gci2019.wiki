@@ -36,7 +36,10 @@ Tasks list
   - https://github.com/tdhock/PeakSegJoint
   - https://github.com/tdhock/directlabels
   - https://github.com/tdhock/WeightedROC
-- Setup linux/mac/windows CI + code coverage + badges in README. Good examples are [https://github.com/HenrikBengtsson/future/#software-status](future) [https://github.com/tidyverse/tidyr#tidyr-](tidyr)
+- Setup linux/mac/windows CI + code coverage + code_quality + other badges in README. Good examples are [https://github.com/HenrikBengtsson/future/#software-status](future) [https://github.com/tidyverse/tidyr#tidyr-](tidyr)
+
+[Code_Quality_Badges] (https://app.codacy.com/login)
+
   - https://github.com/tdhock/penaltyLearning only has travis/linux CI
   - https://github.com/tdhock/PeakSegOptimal only has travis/linux CI
   - https://github.com/tdhock/PeakSegDP only has travis/linux CI
