@@ -1,10 +1,14 @@
-The project ideas need to be small tasks (each doable in about a day) suitable for high school students. No developing new R packages from scratch. But some appropriate ideas would be
+The project ideas need to be small tasks (each doable in a few hours) suitable for high school students. Some appropriate ideas (with links to more detailed descriptions on the Common Task Info page):
 - closing issues
 - fixing simple bugs
 - updating documentation
-- setting up pkgdown web pages for projects that don't already have it
-- setting up CI for projects that don't already have it
+- [pkgdown](https://github.com/rstats-gsoc/gci2019/wiki/Common-Task-Information#creating-pkgdown-docs): setting up pkgdown web pages for projects that don't already have it
+- [CI+badges](https://github.com/rstats-gsoc/gci2019/wiki/Common-Task-Information#ci-setup--badges): setting up CI and badges for projects that don't already have it
+
+Some ideas which are NOT appropriate include:
+- developing new R packages from scratch. 
 - setting up sample R packages with specific functions [which can be done in 1-2 days]
+- anything else that takes a whole day or more.
 
 Mentor responsibilities are listed on
 https://developers.google.com/open-source/gci/help/responsibilities#mentor_responsibilities
