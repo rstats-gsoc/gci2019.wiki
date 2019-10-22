@@ -6,4 +6,6 @@
 
 ## CI setup + badges
 
-TODO
+Good examples of packages which already have this are [https://github.com/HenrikBengtsson/future/#software-status](future) [https://github.com/tidyverse/tidyr#tidyr-](tidyr)
+
+Also may think about [Code_Quality_Badges](https://app.codacy.com/login)
