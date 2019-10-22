@@ -4,6 +4,7 @@ The project ideas need to be small tasks (each doable in about a day) suitable f
 - updating documentation
 - setting up pkgdown web pages for projects that don't already have it
 - setting up CI for projects that don't already have it
+- setting up sample R packages with specific functions [which can be done in 1-2 days]
 
 Mentor responsibilities are listed on
 https://developers.google.com/open-source/gci/help/responsibilities#mentor_responsibilities
@@ -13,6 +14,9 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
 Tasks list
 
 - Find issues which are labeled as beginner-task, and fix/close them.
+  - create separate sample packages with following functions each: calculator, basic x-y graphs , (things can be added more)
+   [Support:] (https://support.rstudio.com/hc/en-us/articles/200486488-Developing-Packages-with-RStudio)
+
   - 6 in [data.table](https://github.com/Rdatatable/data.table/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner-task) as of 16 Oct 2019.
   - other packages?
 - Find packages without pkgdown web sites, and make them.
@@ -66,3 +70,4 @@ Mentors:
 - John C. Nash, nashjc@uottawa.ca, https://github.com/nashjc
 - Vijay Barve, vijay.barve@gmail.com, https://github.com/vijaybarve
 - Sunny Dhoke, sunnydhoke22@gmail.com, https://github.com/sunn-e
+- Vivek Kumar, kr.vivek.ab@gmail.com, https://github.com/vivekktiwari
