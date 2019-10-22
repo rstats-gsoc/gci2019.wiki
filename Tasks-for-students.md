@@ -20,9 +20,6 @@ https://developers.google.com/open-source/gci/help/responsibilities#mentor_respo
 TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
 
 - Find issues which are labeled as beginner-task, and fix/close them.
-  - create separate sample packages with following functions each: calculator, basic x-y graphs , (things can be added more)
-   [Support:] (https://support.rstudio.com/hc/en-us/articles/200486488-Developing-Packages-with-RStudio)
-
   - 6 in [data.table](https://github.com/Rdatatable/data.table/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner-task) as of 16 Oct 2019.
   - other packages?
 - Find packages without pkgdown web sites, and make them.
@@ -46,10 +43,7 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - https://github.com/tdhock/PeakSegJoint
   - https://github.com/tdhock/directlabels
   - https://github.com/tdhock/WeightedROC
-- Setup linux/mac/windows CI + code coverage + code_quality + other badges in README. Good examples are [https://github.com/HenrikBengtsson/future/#software-status](future) [https://github.com/tidyverse/tidyr#tidyr-](tidyr)
-
-[Code_Quality_Badges] (https://app.codacy.com/login)
-
+- Setup linux/mac/windows CI + code coverage + code_quality + other badges in README. 
   - https://github.com/tdhock/penaltyLearning only has travis/linux CI
   - https://github.com/tdhock/PeakSegOptimal only has travis/linux CI
   - https://github.com/tdhock/PeakSegDP only has travis/linux CI
