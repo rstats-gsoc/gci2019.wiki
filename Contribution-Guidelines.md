@@ -1,7 +1,7 @@
 Welcome to the wiki page of The R Project in GCI 2019!
 
 # Review Process
-There are few guidelines you have to keep in mind while contributing to JBoss during GCI
+There are few guidelines you have to keep in mind while contributing to R Project during GCI
 
 * When assigning a task, please make sure you totally understand it. If you have any questions, feel free to ask in our GCI Gitter Chatroom
 
@@ -17,4 +17,4 @@ As a general practice, do not ping any mentor personally until he specifically a
 
 * If your task is approved, you may go ahead and assign yourself another task.
 
-Hope you people have a good time contributing in JBoss Community! If there are any queries/suggestions feel free to ask them in our GCI Gitter Chatroom
+Hope you people have a good time contributing in R Community! If there are any queries/suggestions feel free to ask them in our [GCI Gitter Chatroom] (https://gitter.im/rstats-gci/community)
