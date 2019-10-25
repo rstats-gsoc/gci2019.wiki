@@ -87,6 +87,7 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - Generate a GeoJSON data file from this curated CSV file for satRdays
   - Add hyperlinks to profiles of the Global Leadership Team and Global Team for R-Ladies on [this dashboard](https://r-community.github.io/user-groups/rladies.html)
   - Add missing profiles for R-Ladies Global Team Members on [the dashboard](https://r-community.github.io/user-groups/rladies.html)
+  - Design a logo for R Community Explorer
 
 
 - R-Hub: Use the [cranlogs](https://github.com/r-hub/cranlogs.app) API to obtain summaries of R/package downloads
