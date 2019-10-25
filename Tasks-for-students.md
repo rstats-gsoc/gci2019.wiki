@@ -67,6 +67,19 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - https://github.com/benubah/r-community-explorer
   - https://github.com/RConsortium/project-analysis
 
+- RC
+  - Add latitude and longitude columns with corresponding values to the CSV file - https://github.com/RConsortium/project-analysis/blob/master/data/events.csv
+  - Generate a GeoJSON data file from this updated CSV
+  - Create a leaflet map with this data
+  - Create a heatmap / density map with this data
+
+- R Community Explorer
+  - Write code that reads this [CSV file](https://jumpingrivers.github.io/meetingsR/groups.csv), remove all those records that contain the string, "https://www.meetup.com/" in the 5th column and save the rest in a new CSV file.
+  - Add latitude and longitude columns with corresponding values to the new CSV file generated above.
+  - Generate a GeoJSON data file from this new CSV file
+  - Curate all [PAST SatRday events](https://satrdays.org/events/) in a CSV file on GitHub with latitude and longitude data 
+  - Generate a GeoJSON data file from this curated CSV file for satRdays
+
 Mentors:
 - Toby Dylan Hocking, toby.hocking@r-project.org, https://github.com/tdhock
 - Benaiah C. Ubah, ubah.ben22@gmail.com, https://github.com/benubah
