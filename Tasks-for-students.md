@@ -63,7 +63,7 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - https://github.com/vijaybarve/bdvis
   - https://github.com/vijaybarve/taxotools
 
-- Documentation of all the tools (and their web links) used to build and deploy the following:
+- Provide documentation (in README pages) of all the tools (and their web links) used to build and deploy the following:
   - https://github.com/benubah/r-community-explorer
   - https://github.com/RConsortium/project-analysis
 
@@ -73,6 +73,7 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - Create a leaflet map with this data
   - Create a heatmap / density map with this data
   - Curate a CSV of all [RC working groups](https://www.r-consortium.org/projects/isc-working-groups)
+  - Generate a list of all R-Hub platforms in a CSV file
   - Add text and hyperlink for the most recent quarterly reports of ISC projects on [this dashboard](https://rconsortium.github.io/project-analysis/isc.html)
 
 - R Community Explorer
@@ -85,7 +86,19 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - Curate all [PAST SatRday events](https://satrdays.org/events/) in a CSV file on GitHub with latitude and longitude data 
   - Generate a GeoJSON data file from this curated CSV file for satRdays
   - Add hyperlinks to profiles of the Global Leadership Team and Global Team for R-Ladies on [this dashboard](https://r-community.github.io/user-groups/rladies.html)
-  - Add missing profiles for R-Ladies Global Team Members
+  - Add missing profiles for R-Ladies Global Team Members on [the dashboard](https://r-community.github.io/user-groups/rladies.html)
+
+
+- R-Hub: Use the [cranlogs](https://github.com/r-hub/cranlogs.app) API to obtain summaries of R/package downloads
+  - Total R downloads for 2018 and 2019
+  - Total R package downloads for 2018 and 2019
+  - Total R package downloads Half-yearly (Jan-Jun, Jul-Dec) 2018 and 2019
+
+- StackOverflow: Use the [StackOverflow Data Explorer](https://data.stackexchange.com/stackoverflow/queries) to perform  the following queries related to R:
+  - Number of StackOverflow questions tagged R in 2018 and 2019
+  - Page View count for StackOverflow questions tagged R in 2018 and 2019
+  - Answer count for StackOverflow questions tagged R in 2018 and 2019
+  - Comment count for StackOverflow questions tagged R in 2018 and 2019
 
 Mentors:
 - Toby Dylan Hocking, toby.hocking@r-project.org, https://github.com/tdhock
