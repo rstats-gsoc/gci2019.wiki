@@ -63,7 +63,7 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - https://github.com/vijaybarve/bdvis
   - https://github.com/vijaybarve/taxotools
 
-- Documentation of all the tools (and their web links) used to build and deploy the following on their README:
+- Documentation of all the tools (and their web links) used to build and deploy the following:
   - https://github.com/benubah/r-community-explorer
   - https://github.com/RConsortium/project-analysis
 
@@ -73,16 +73,19 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - Create a leaflet map with this data
   - Create a heatmap / density map with this data
   - Curate a CSV of all [RC working groups](https://www.r-consortium.org/projects/isc-working-groups)
+  - Add text and hyperlink for the most recent quarterly reports of ISC projects on [this dashboard](https://rconsortium.github.io/project-analysis/isc.html)
 
 - R Community Explorer
   - Write code that reads this [CSV file](https://raw.githubusercontent.com/benubah/r-community-explorer/master/docs/data/rugs.csv) and extract groups that were created between July and September 2019
   - From the selected data above provide answers to the questions: How many groups were created in each month? How many groups were created between July and September? 
-  - More answers to be provided from the above selected data are: What is the total number of members in all these groups? How many of these most recent groups have had a past event? How many of these groups are R-Ladies groups?
+  - More answers to be provided from the above selected data are: What is the total number of members in all these groups? How many of these most recent groups have had a past event? How many of these groups are R-Ladies groups? In what countries are these groups located?
   - Write code that reads this [CSV file](https://jumpingrivers.github.io/meetingsR/groups.csv), remove all those records that contain the string, "https://www.meetup.com/" in the 5th column and save the rest in a new CSV file.
   - Add latitude and longitude columns with corresponding values to the new CSV file generated above.
   - Generate a GeoJSON data file from this new CSV file
   - Curate all [PAST SatRday events](https://satrdays.org/events/) in a CSV file on GitHub with latitude and longitude data 
   - Generate a GeoJSON data file from this curated CSV file for satRdays
+  - Add hyperlinks to profiles of the Global Leadership Team and Global Team for R-Ladies on [this dashboard](https://r-community.github.io/user-groups/rladies.html)
+  - Add missing profiles for R-Ladies Global Team Members
 
 Mentors:
 - Toby Dylan Hocking, toby.hocking@r-project.org, https://github.com/tdhock
