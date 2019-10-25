@@ -74,6 +74,7 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - Create a heatmap / density map with this data
 
 - R Community Explorer
+  - Write code that reads this [CSV file](https://raw.githubusercontent.com/benubah/r-community-explorer/master/docs/data/rugs.csv) and extract groups that were created between July and September 2019
   - Write code that reads this [CSV file](https://jumpingrivers.github.io/meetingsR/groups.csv), remove all those records that contain the string, "https://www.meetup.com/" in the 5th column and save the rest in a new CSV file.
   - Add latitude and longitude columns with corresponding values to the new CSV file generated above.
   - Generate a GeoJSON data file from this new CSV file
