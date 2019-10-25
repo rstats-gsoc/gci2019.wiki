@@ -72,6 +72,7 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - Generate a GeoJSON data file from this updated CSV
   - Create a leaflet map with this data
   - Create a heatmap / density map with this data
+  - Curate a CSV of all [RC working groups](https://www.r-consortium.org/projects/isc-working-groups)
 
 - R Community Explorer
   - Write code that reads this [CSV file](https://raw.githubusercontent.com/benubah/r-community-explorer/master/docs/data/rugs.csv) and extract groups that were created between July and September 2019
