@@ -93,13 +93,14 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - Total R downloads for 2018 and 2019
   - Total R package downloads for 2018 and 2019
   - Total R package downloads Half-yearly (Jan-Jun, Jul-Dec) 2018 and 2019
+  - Combine this data and past available data into a CSV or JSON data store
 
 - StackOverflow: Use the [StackOverflow Data Explorer](https://data.stackexchange.com/stackoverflow/queries) to perform  the following queries related to R:
   - Number of StackOverflow questions tagged R in 2018 and 2019
   - Page View count for StackOverflow questions tagged R in 2018 and 2019
   - Answer count for StackOverflow questions tagged R in 2018 and 2019
   - Comment count for StackOverflow questions tagged R in 2018 and 2019
-
+  -   - Combine this data and past available data into a CSV or JSON data store
 Mentors:
 - Toby Dylan Hocking, toby.hocking@r-project.org, https://github.com/tdhock
 - Benaiah C. Ubah, ubah.ben22@gmail.com, https://github.com/benubah
