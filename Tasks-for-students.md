@@ -100,7 +100,8 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - Page View count for StackOverflow questions tagged R in 2018 and 2019
   - Answer count for StackOverflow questions tagged R in 2018 and 2019
   - Comment count for StackOverflow questions tagged R in 2018 and 2019
-  -   - Combine this data and past available data into a CSV or JSON data store
+  - Combine this data and past available data into a CSV or JSON data store
+
 Mentors:
 - Toby Dylan Hocking, toby.hocking@r-project.org, https://github.com/tdhock
 - Benaiah C. Ubah, ubah.ben22@gmail.com, https://github.com/benubah
