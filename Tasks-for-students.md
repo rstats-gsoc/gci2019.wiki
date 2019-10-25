@@ -76,7 +76,7 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
 - R Community Explorer
   - Write code that reads this [CSV file](https://raw.githubusercontent.com/benubah/r-community-explorer/master/docs/data/rugs.csv) and extract groups that were created between July and September 2019
   - From the selected data above provide answers to the questions: How many groups were created in each month? How many groups were created between July and September? 
-  - More questions to be provided from the above selected data are: What is the total number of members in all these groups? How many of these most recent groups have had a past event? How many of these groups are R-Ladies groups?
+  - More answers to be provided from the above selected data are: What is the total number of members in all these groups? How many of these most recent groups have had a past event? How many of these groups are R-Ladies groups?
   - Write code that reads this [CSV file](https://jumpingrivers.github.io/meetingsR/groups.csv), remove all those records that contain the string, "https://www.meetup.com/" in the 5th column and save the rest in a new CSV file.
   - Add latitude and longitude columns with corresponding values to the new CSV file generated above.
   - Generate a GeoJSON data file from this new CSV file
