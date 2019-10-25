@@ -63,6 +63,10 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - https://github.com/vijaybarve/bdvis
   - https://github.com/vijaybarve/taxotools
 
+- Documentation of all the tools (and their web links) used to build and deploy the following on their README:
+  - https://github.com/benubah/r-community-explorer
+  - https://github.com/RConsortium/project-analysis
+
 Mentors:
 - Toby Dylan Hocking, toby.hocking@r-project.org, https://github.com/tdhock
 - Benaiah C. Ubah, ubah.ben22@gmail.com, https://github.com/benubah
