@@ -21,6 +21,7 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
 
 - Find issues which are labeled as beginner-task, and fix/close them.
   - 6 in [data.table](https://github.com/Rdatatable/data.table/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner-task) as of 16 Oct 2019.
+  - https://github.com/search?p=2&q=is%3Aopen+is%3Aissue+label%3Abeginner+language%3AR+state%3Aopen&type=Issues
   - other packages?
 - Find packages without pkgdown web sites, and make them.
   - https://github.com/tdhock/penaltyLearning
