@@ -66,6 +66,7 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
 - MRE?
 - migrate a github repo to gitlab? tutorial here https://blog.methodsconsultants.com/posts/developing-r-packages-with-usethis-and-gitlab-ci-part-ii/
 - translate github-centric R tutorials to gitlab, https://www.google.com/search?q=using+github+with+r https://www.google.com/search?q=using+travis+with+r 
+- Draw a cheatsheet ex https://github.com/Rdatatable/data.table#cheatsheets 
 
 - Restructure package and documentation (NEED TO BE MORE SPECIFIC)
   - https://github.com/avinashbarnwal/Momentum-Strategy
