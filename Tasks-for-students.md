@@ -56,6 +56,8 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - https://github.com/tdhock/nc only has travis/linux CI and code coverage
   - https://github.com/tdhock/WeightedROC only has travis/linux CI and code coverage
 
+- add license to DESCRIPTION
+
 - Restructure package and documentation (NEED TO BE MORE SPECIFIC)
   - https://github.com/avinashbarnwal/Momentum-Strategy
 
