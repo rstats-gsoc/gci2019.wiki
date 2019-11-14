@@ -65,6 +65,7 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
 - animint2 manual post rendered Rmd or gist
 - MRE?
 - migrate a repo to gitlab?
+- translate github-centric tutorials to gitlab
 
 - Restructure package and documentation (NEED TO BE MORE SPECIFIC)
   - https://github.com/avinashbarnwal/Momentum-Strategy
