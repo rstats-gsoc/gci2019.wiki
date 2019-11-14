@@ -60,12 +60,12 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
 - bug triage
 - build package on their computer.
 - artwork/badge
-- blog post on rweekly
+- write a blog post for rweekly or r-bloggers
 - test for increasing code coverage.
 - animint2 manual post rendered Rmd or gist
 - MRE?
-- migrate a repo to gitlab?
-- translate github-centric tutorials to gitlab
+- migrate a github repo to gitlab? tutorial here https://blog.methodsconsultants.com/posts/developing-r-packages-with-usethis-and-gitlab-ci-part-ii/
+- translate github-centric R tutorials to gitlab, https://www.google.com/search?q=using+github+with+r https://www.google.com/search?q=using+travis+with+r 
 
 - Restructure package and documentation (NEED TO BE MORE SPECIFIC)
   - https://github.com/avinashbarnwal/Momentum-Strategy
