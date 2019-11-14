@@ -57,6 +57,14 @@ TODO https://developers.google.com/open-source/gci/help/org-sample-tasks
   - https://github.com/tdhock/WeightedROC only has travis/linux CI and code coverage
 
 - add license to DESCRIPTION
+- bug triage
+- build package on their computer.
+- artwork/badge
+- blog post on rweekly
+- test for increasing code coverage.
+- animint2 manual post rendered Rmd or gist
+- MRE?
+- migrate a repo to gitlab?
 
 - Restructure package and documentation (NEED TO BE MORE SPECIFIC)
   - https://github.com/avinashbarnwal/Momentum-Strategy
