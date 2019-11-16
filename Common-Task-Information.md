@@ -9,3 +9,8 @@
 Good examples of packages which already have this are [https://github.com/HenrikBengtsson/future/#software-status](future) [https://github.com/tidyverse/tidyr#tidyr-](tidyr)
 
 Also may think about [Code_Quality_Badges](https://app.codacy.com/login)
+
+
+## Installing R and RStudio
+
+You can get and [install R freely from CRAN](https://cran.r-project.org/).  RStudio IDE can be downloaded and installed from here: https://rstudio.com/products/rstudio/download/#download
