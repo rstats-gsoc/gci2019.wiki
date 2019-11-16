@@ -19,3 +19,9 @@ You can get and [install R freely from CRAN](https://cran.r-project.org/).  RStu
 ## Installing R packages
 
 To install an R package that is available on CRAN, use this command on the R console: `install.packages("package_name")`. You can find more information here: http://www.sthda.com/english/wiki/installing-and-using-r-packages
+
+## Reading and Writing CSV data
+
+You can find help on this at the following links:
+https://www.tutorialspoint.com/r/r_csv_files.htm
+https://www.cyclismo.org/tutorial/R/input.html#reading-a-csv-file
