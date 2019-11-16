@@ -14,3 +14,8 @@ Also may think about [Code_Quality_Badges](https://app.codacy.com/login)
 ## Installing R and RStudio
 
 You can get and [install R freely from CRAN](https://cran.r-project.org/).  RStudio IDE can be downloaded and installed from here: https://rstudio.com/products/rstudio/download/#download
+
+
+## Installing R packages
+
+To install an R package that is available on CRAN, use this command on the R console: `install.packages("package_name")`. You can find more information here: http://www.sthda.com/english/wiki/installing-and-using-r-packages
