@@ -27,3 +27,15 @@ You can find help on this at the following links:
 https://www.tutorialspoint.com/r/r_csv_files.htm
 
 https://www.cyclismo.org/tutorial/R/input.html#reading-a-csv-file
+
+
+## Data frames and Subsetting Data
+
+Tutorials on data frames and data manipulation:
+
+ http://www.programmingr.com/examples/r-dataframe/
+
+Find some examples on how to subset data at the following links:
+
+https://www.statmethods.net/management/subset.html
+https://www.r-bloggers.com/5-ways-to-subset-a-data-frame-in-r/
