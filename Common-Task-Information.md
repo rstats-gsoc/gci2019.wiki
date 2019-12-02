@@ -38,4 +38,5 @@ Tutorials on data frames and data manipulation:
 Find some examples on how to subset data at the following links:
 
 https://www.statmethods.net/management/subset.html
+
 https://www.r-bloggers.com/5-ways-to-subset-a-data-frame-in-r/
