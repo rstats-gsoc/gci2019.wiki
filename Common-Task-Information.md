@@ -1,15 +1,4 @@
-## Creating pkgdown docs
-
-[pkgdown](https://pkgdown.r-lib.org/articles/pkgdown.html) is an R package which can be used to create documentation web sites for R packages.
-
-[usethis::use_pkgdown_travis](https://usethis.r-lib.org/reference/use_pkgdown.html) can help with setup.
-
-## CI setup + badges
-
-Good examples of packages which already have this are [https://github.com/HenrikBengtsson/future/#software-status](future) [https://github.com/tidyverse/tidyr#tidyr-](tidyr)
-
-Also may think about [Code_Quality_Badges](https://app.codacy.com/login)
-
+Book describing R package development: http://r-pkgs.had.co.nz/tests.html
 
 ## Installing R and RStudio
 
