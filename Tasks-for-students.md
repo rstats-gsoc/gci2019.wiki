@@ -3,6 +3,7 @@
 The project ideas need to be small tasks (each doable in a few hours) suitable for high school students. Some appropriate ideas (with links to more detailed descriptions on the Common Task Info page):
 - closing issues
 - fixing simple bugs
+- translation! https://developer.r-project.org/Translations30.html
 - updating documentation
 - [pkgdown](https://github.com/rstats-gsoc/gci2019/wiki/Common-Task-Information#creating-pkgdown-docs): setting up pkgdown web pages for projects that don't already have it
 - [CI+badges](https://github.com/rstats-gsoc/gci2019/wiki/Common-Task-Information#ci-setup--badges): setting up CI and badges for projects that don't already have it
